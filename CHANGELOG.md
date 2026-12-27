@@ -1,5 +1,12 @@
 # Change Log
 
+## 8.2.1 - 26-Dec-2026
+
+### Changed
+
+- The generated `Designer.cs` no longer has a blank line between resource properties.
+- Package updates.
+
 ## 8.2.0 - 27-Sep-2026
 
 ### New
