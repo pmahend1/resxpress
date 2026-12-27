@@ -310,6 +310,7 @@ ${spaces}	${accessModifier} static global::System.Globalization.CultureInfo Cult
 			const summaryValue = entry.value.replace(/(?:\r\n|\r|\n)/g, "\n		/// ");
 			const propertyName = convertToPascalCase(entry.key);
 			resourceCSharpClassText += `
+
 ${spaces}	/// <summary>
 ${spaces}	/// Looks up a localized string similar to ${summaryValue}.
 ${spaces}	/// </summary>
