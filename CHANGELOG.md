@@ -4,7 +4,8 @@
 
 ### Changed
 
-- The generated `Designer.cs` no longer has a blank line between resource properties.
+- The blank lines between resource properties in the generated `Designer.cs` no longer contain a
+  stray tab.
 - Package updates.
 
 ## 8.2.0 - 27-Sep-2026
