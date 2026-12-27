@@ -174,7 +174,7 @@
         "sort"
     ],
     "markdown": "standard",
-    "packageManager": "pnpm@12.6.0",
+    "packageManager": "pnpm@12.31.0",
     "scripts": {
         "compile": "webpack --mode development",
         "watch": "webpack --mode development --watch",
@@ -185,17 +185,17 @@
         "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --import ./src/test/tsExtensionResolver.mjs --test src/test/*.test.ts"
     },
     "devDependencies": {
-        "@types/node": "^24.19.0",
+        "@types/node": "^24.19.5",
         "@types/vscode": "^1.125.0",
         "@vscode/test-electron": "^3.1.0",
-        "@vscode/vsce": "^4",
-        "eslint": "^10.11.0",
-        "ovsx": "^1.2.0",
+        "@vscode/vsce": "^4.1.1",
+        "eslint": "^10.17.0",
+        "ovsx": "^1.5.0",
         "ts-loader": "^9.6.2",
         "typescript": "^6.0.3",
-        "typescript-eslint": "^8.70.1",
-        "webpack": "^5.111.1",
-        "webpack-cli": "^7.2.3",
+        "typescript-eslint": "^8.77.0",
+        "webpack": "^5.114.4",
+        "webpack-cli": "^7.3.4",
         "xml-js": "^1.6.11"
     }
 }
